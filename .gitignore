@@ -1,0 +1,13 @@
+node_modules
+
+# Distribution
+dist
+build
+
+# Environment
+.env
+.env.local
+
+# Playwright
+playwright-report
+test-results
